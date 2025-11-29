@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function Validate_form(){
+            var x=document.forms["apple"]["fname"].value
+            if (x=="") {
+                alert("name must me filled up")
+                return(false)
+            } 
+            else(document.write("name successfully summited"))
+            
+        }
+    </script>
+</head>
+<body>
+    <form name="apple" onsubmit="Validate_form()">
+       name:<input name="fname" type="text">
+       <br>
+       <input type="submit" value="submit" >
+       <p id="msg"></p>
+    </form>
+    
+</body>
+</html>
